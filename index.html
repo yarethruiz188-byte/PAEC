@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAEC: Espacios que nos unen | CBTIS No. 5</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CBTIS No. 5 | <span>PAEC</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyecto">El Proyecto</a></li>
+            <li><a href="#registro">Registro</a></li>
+            <li><a href="#organizacion">Organización</a></li>
+            <li><a href="#disenos">Diseños</a></li>
+            <li><a href="#evidencias">Evidencias</a></li>
+            <li><a href="#reflexion">Reflexión</a></li>
+        </ul>
+        <button id="btn-tema" class="btn-secundario" title="Cambiar paleta de colores"> 🎨Cambiar Tema</button>
+    </nav>
+
+    <!-- 1. PORTADA INTRODUCTORIA -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Proyecto Aula, Escuela y Comunidad (PAEC)</span>
+            <h1>"Espacios que nos unen"</h1>
+            <h2>Centro de Bachillerato Tecnológico Industrial y de Servicios No. 5</h2>
+
+            <div class="datos-alumno">
+                <p><strong>Alumno(a):</strong> Antonio Flores Josajanny Gpe. y Ruiz Hernandez Mersy Yareth</p>
+                <p><strong>Grupo:</strong> 5°EV | <strong>Asignatura:</strong> Submodulos 1 y 2</p>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#proyecto" class="btn-primario">Conocer el proyecto</a>
+                <button id="btn-apoyo" class="btn-outline">👍 Apoyo este proyecto (<span id="contador-apoyo">0</span>)</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img id="img-portada" src="reciclaje3.jpg" alt="Imagen representativa del proyecto en el CBTIS No. 5">
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- 2. ¿EN QUÉ CONSISTE EL PROYECTO? -->
+        <section id="proyecto" class="seccion card">
+            <h2>2. ¿En qué consiste el proyecto?</h2>
+            <p class="texto-destacado">
+                El proyecto tiene como objetivo promover la creación y acondicionamiento de espacios de convivencia dentro del plantel mediante la participación de estudiantes, docentes, familias y comunidad escolar, aprovechando materiales reutilizables y reciclados para generar lugares agradables, seguros y funcionales donde los estudiantes puedan descansar, realizar tareas, leer, comer, jugar y convivir, favoreciendo la sana convivencia, el sentido de pertenencia y el manejo adecuado de las emociones.
+                En total se logro recaudar $26,931.00 MX, que se ocuparan para necesidades en el plantel.
+            </p>
+
+            <div class="grid-beneficios">
+                <div class="item-beneficio">
+                    <span class="icono">♻️</span>
+                    <h3>Sustentabilidad</h3>
+                    <p>Reutilización de materiales y reciclaje activo en la escuela.</p>
+                </div>
+                <div class="item-beneficio">
+                    <span class="icono">🤝</span>
+                    <h3>Comunidad</h3>
+                    <p>Trabajo conjunto entre alumnos, docentes y familias.</p>
+                </div>
+                <div class="item-beneficio">
+                    <span class="icono">🧠</span>
+                    <h3>Bienestar</h3>
+                    <p>Espacios seguros para la salud emocional y el estudio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. REGISTRO DIGITAL DE RECOLECCIÓN DE LATAS -->
+        <section id="registro" class="seccion card">
+            <h2>3. Registro Digital de Recolección de Latas de Aluminio</h2>
+            <p>
+                Llevar un control digital detallado permite medir el impacto real de cada grupo, garantizar la transparencia en las cantidades recolectadas y motivar la participación constante de toda la comunidad estudiantil.
+            </p>
+
+            <div class="registro-grid">
+                <div class="excel-captura">
+                    <h3>Captura de Tabla en Excel</h3>
+                    <img id="img-excel" src="reciclaje8.PNG" alt="Captura de pantalla de la tabla en Excel">
+                    <p class="caption">Sube aquí la captura de tu hoja de cálculo de Excel.</p>
+                </div>
+
+                <div class="tabla-contenedor">
+                    <h3>Registro de Recolección por Grupo</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Grupo</th>
+                                <th>Responsable</th>
+                                <th>Cantidad de latas recolectadas</th>
+                                <th>Fecha de entrega</th>
+                                <th>Total acumulado por grupo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Datos de ejemplo: cámbialos por los datos reales de tu plantel -->
+                            <tr>
+                                <td>1°eros</td>
+                                <td>Profesores de 1ero</td>
+                                <td>1 kilo aprox</td>
+                                <td>26/11/2026</td>
+                                <td>443</td>
+                            </tr>
+                            <tr>
+                                <td>3°eros</td>
+                                <td>Profesores de 3ero<NO class="5"></NO></td>
+                                <td>1 kilo aprox.</td>
+                                <td>26/11/2026</td>
+                                <td>305</td>
+                            </tr>
+                            <tr>
+                                <td>5°tos</td>
+                                <td>Profesores de 5to</td>
+                                <td>1 kilo aprox.</td>
+                                <td>26/11/2026</td>
+                                <td>254</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="calculadora-box">
+                        <h4>🧮 Calculadora Rápida de Acopio</h4>
+                        <p>Suma las latas recolectadas entre dos entregas o grupos:</p>
+                        <div class="calc-inputs">
+                            <input type="number" id="latas1" placeholder="Latas 1" min="0">
+                            <span>+</span>
+                            <input type="number" id="latas2" placeholder="Latas 2" min="0">
+                             <span>+</span>
+                            <input type="number" id="latas3" placeholder="Latas 3" min="0">
+                            <button id="btn-calcular" class="btn-primario">Sumar</button>
+                        </div>
+                        <p id="resultado-calc" class="resultado-texto"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 y 5. ORGANIZACIÓN, ECONOMÍA CIRCULAR Y VENTA -->
+        <section id="organizacion" class="seccion card">
+            <h2>4. Organización, Economía Circular y Venta de Materiales</h2>
+            <div class="dos-columnas">
+                <div>
+                    <h3>¿Cómo nos organizamos?</h3>
+                    <ul class="lista-check">
+                        <li><strong>Participación escolar:</strong> Cada grupo designó un representante encargado de registrar y motivar el acopio continuo.</li>
+                        <li><strong>Clasificación y almacenamiento:</strong> Las latas se compactan para ahorrar espacio, se separan de otros residuos y se almacenan en costales limpios dentro del plantel.</li>
+                        <li><strong>Entrega programada:</strong> Se realizan entregas periódicas con registro de fecha y cantidad para llevar un control claro.</li>
+                        <li><strong>Economía circular:</strong> Aprovechamos residuos reutilizables y reciclables para generar valor comunitario y financiar mejoras dentro de la escuela.</li>
+                    </ul>
+                </div>
+                <div class="venta-box">
+                    <h3>5. Venta de Materiales y Obtención de Recursos</h3>
+                    <p>
+                        La venta de las latas de aluminio y materiales reciclables permite reunir recursos económicos que se destinan a comprar insumos y construir los espacios de convivencia del CBTIS No. 5.
+                    </p>
+                    <img id="img-venta" src="reciclaje7.jpg.jpg" alt="Entrega o venta de latas de aluminio">
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. DISEÑO DE LOS ESPACIOS DE CONVIVENCIA -->
+        <section id="disenos" class="seccion card">
+            <h2>6. Propuestas de Diseño de los Espacios</h2>
+            <p>
+                Las propuestas consideran el uso de <strong>material de fierro</strong> por su resistencia y durabilidad, pensadas para que los estudiantes puedan descansar, realizar tareas, leer, comer y convivir.
+            </p>
+
+            <div class="grid-disenos">
+                <div class="diseno-card">
+                    <img id="img-diseno1" src="reciclaje4.jpg" alt="Propuesta de diseño con fierro 1">
+                    <div class="card-body">
+                        <h3>Comedores y Mesas de Estudio</h3>
+                        <p>Estructuras de fierro resistentes para comer, estudiar en equipo o realizar actividades escolares.</p>
+                    </div>
+                </div>
+
+                <div class="diseno-card">
+                    <img id="img-diseno2" src="reciclaje2.jpg" alt="Propuesta de diseño con fierro 2">
+                    <div class="card-body">
+                        <h3>Zonas de Descanso y Lectura</h3>
+                        <p>Bancas reforzadas con fierro en áreas de convivencia para descansar, leer y compartir.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="encuesta-box">
+                <h3>📊 Encuesta Interactiva: ¿Qué espacio de convivencia prefieres?</h3>
+                <form id="form-encuesta">
+                    <label><input type="radio" name="espacio" value="Comedores y mesas de estudio en fierro" required> Comedores y mesas de estudio en fierro</label>
+                    <label><input type="radio" name="espacio" value="Áreas de lectura y descanso"> Áreas de lectura y descanso</label>
+                    <label><input type="radio" name="espacio" value="Espacios de convivencia y juegos"> Espacios de convivencia y juegos</label>
+                    <button type="submit" class="btn-primario">Votar</button>
+                </form>
+                <div id="resultado-encuesta" class="resultado-texto"></div>
+            </div>
+        </section>
+
+        <!-- 7. EVIDENCIAS REALES -->
+        <section id="evidencias" class="seccion card">
+            <h2>7. Evidencias Reales: "Espacios que nos unen en el CBTIS No. 5"</h2>
+            <p>Sube tus fotografías reales y ajusta cada descripción según lo que muestre la imagen:</p>
+
+            <div class="galeria">
+                <figure class="foto-item">
+                    <img id="img-ev1" src="reciclaje1.jpg" alt="Evidencia 1">
+                    <div class="card-body">
+                        <figcaption><strong>Recolección de latas:</strong> Participación estudiantil reuniendo material de aluminio en el plantel.</figcaption>
+                    </div>
+                </figure>
+
+                <figure class="foto-item">
+                    <img id="img-ev2" src="reciclaje5.jpg" alt="Evidencia 2">
+                    <div class="card-body">
+                        <figcaption><strong>Clasificación y organización:</strong> Separación y conteo del material recolectado por los grupos.</figcaption>
+                    </div>
+                </figure>
+
+                <figure class="foto-item">
+                    <img id="img-ev3" src="reciclaje6.jpg" alt="Evidencia 3">
+                    <div class="card-body">
+                        <figcaption><strong>Comunidad escolar en acción:</strong> Trabajo conjunto de estudiantes, docentes y familias para acondicionar espacios.</figcaption>
+                    </div>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 8. REFLEXIÓN PERSONAL -->
+        <section id="reflexion" class="seccion card reflexion-card">
+            <h2>8. Reflexión Personal</h2>
+            <p>
+                Contar con espacios adecuados dentro del CBTIS No. 5 es importante porque nos permite tener lugares seguros y agradables para descansar, estudiar, comer y convivir, lo que favorece el bienestar emocional y el sentido de pertenencia.
+            </p>
+            <p>
+                El reciclaje ayuda a cuidar el medio ambiente al reducir residuos y aprovechar materiales, mientras que trabajar en equipo fortalece valores como la responsabilidad, el respeto y la cooperación. Con este proyecto se beneficia toda la comunidad escolar —alrededor de [escribe el número aproximado de personas de tu plantel]—.
+            </p>
+
+            <blockquote class="frase-final">
+                "Cuidar y valorar los espacios que nos unen es construir una escuela más humana, limpia y solidaria para todos."
+            </blockquote>
+
+            <div class="mensaje-interactivo">
+                <button id="btn-mensaje" class="btn-primario">💡 Mostrar mensaje de reflexión</button>
+                <p id="texto-mensaje" class="caja-mensaje oculto"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto PAEC "Espacios que nos unen" — CBTIS No. 5</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
